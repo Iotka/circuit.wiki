@@ -108,4 +108,6 @@ Next option window opens. Please select Internet Site and fill in the fqdn of th
 
 Try it out, you'll get nice mails :)
 
+Have a look at our page on http://52.24.24.126:8000/
+
 
