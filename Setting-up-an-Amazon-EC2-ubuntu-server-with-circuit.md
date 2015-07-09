@@ -2,7 +2,7 @@
 
 Here we will show you how to set up an Amazon EC2 ubuntu server to host our circuit-service. This description requires an Amazon account.
 
-Now, after building circuit we want to ## host our service.
+Now, after building circuit we want to  ## host our service.
 
 Let's start with choosing a server. Move to "Instance>Create new Instance". You'll get now a list of the  servers. We want to choose an ubuntu server 64-bit and tick it. After choosing you'll get an overview of the main Information of your server.
 
