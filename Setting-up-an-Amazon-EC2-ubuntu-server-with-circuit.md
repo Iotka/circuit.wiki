@@ -2,11 +2,11 @@
 
 Here we will show you how to set up an Amazon EC2 ubuntu server to host our circuit-service. This description requires an Amazon account.
 
-Now, after building circuit we want to  ## host our service.
+Now, after building circuit we want to host our service.
 
 Let's start with choosing a server. Move to "Instance>Create new Instance". You'll get now a list of the  servers. We want to choose an ubuntu server 64-bit and tick it. After choosing you'll get an overview of the main Information of your server.
 
-So let's ## start with setting up. If you want to ssh, to your machine you'll need a key pair to authenticate your access. You could generate one on the Amazon site at "Network&Security>Key Pairs". After generating you could save your Key Pair on your local computer. 
+So let's start with setting up. If you want to ssh, to your machine you'll need a key pair to authenticate your access. You could generate one on the Amazon site at "Network&Security>Key Pairs". After generating you could save your Key Pair on your local computer. 
 
 After that, we want to connect to our server via ssh. Please execute ssh out of your Key Pair directory and use: 
 
