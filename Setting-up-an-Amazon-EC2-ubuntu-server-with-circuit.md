@@ -1,4 +1,6 @@
-Welcome to the circuit wiki! Here we will show you how to set up an Amazon EC2 ubuntu server to host our circuit-service. This description requires an Amazon account.
+====Welcome to the circuit wiki!==== 
+
+Here we will show you how to set up an Amazon EC2 ubuntu server to host our circuit-service. This description requires an Amazon account.
 
 Now, after building circuit we want to host our service.
 
@@ -98,5 +100,12 @@ Add security rule to allow traffic to port 80. Move in the Amazon Interface to S
 
 Now you could test the reachability by typing the the public ip in the Adress-bar. 
 
+====Installing smtp-server====
+
+<code>sudo apt-get install postfix</code>
+
+Next option window opens. Please select Internet Site and fill in the fqdn of the server.
+
+Try it out, you'll get nice mails :)
 
 
