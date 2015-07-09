@@ -108,6 +108,11 @@ Next option window opens. Please select Internet Site and fill in the fqdn of th
 
 Try it out, you'll get nice mails :)
 
-Have a look at our page on http://52.24.24.126:8000/
+Have a look at our page on http://52.24.24.126:80/
 
+====Updating version on the server====
+
+To update use <code>git pull</code> in the circuit-new directory.
+
+If the server abbort, restart it.
 
